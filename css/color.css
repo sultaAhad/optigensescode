@@ -1,0 +1,73 @@
+:root {
+	/* Colors starts here */
+	--body-color: #ffffff;
+	--color-primary: #fdb022;
+	--color-secondary: #d64123;
+	--extra-color-1: #282828;
+	--text-color-1: #0b1b39;
+	--text-color-2: #000000;
+	--Accent-color-1: #ef4444;
+	--Accent-color-2: #10b981;
+	--section-color: #f8f8f8;
+	--blue-color: #0d103d;
+	--blue-color-second: #0b1b39;
+	--red-color: #ec3047;
+	--xxl-color: #333333;
+	--color-para: #4e555f;
+	--drefour: #4d4d4d;
+	--rate-color: #18ad67;
+}
+.rate-color {
+	color: var(--rate-color);
+}
+.drefour-color {
+	color: var(--drefour);
+}
+.color-para {
+	color: var(--color-para);
+}
+.xxl-color {
+	color: var(--xxl-color);
+}
+.red-color {
+	color: var(--red-color);
+}
+.blue-color-second {
+	color: var(--blue-color-second);
+}
+.blue-color {
+	color: var(--blue-color);
+}
+.section-bg-color {
+	background-color: var(--section-color);
+}
+.accent-color {
+	background-color: #ef4444;
+}
+.color-primary {
+	color: #fdb022;
+}
+.secondary_bg {
+	background-color: var(--color-secondary);
+}
+.secondary_color {
+	color: var(--color-secondary);
+}
+.primary_bg {
+	background-color: var(--color-primary);
+}
+.primary_color {
+	color: var(--color-primary);
+}
+.extra-color-1 {
+	color: var(--extra-color-1);
+}
+.extra-bg-1 {
+	background-color: var(--extra-color-1);
+}
+.text-color-1 {
+	color: var(--text-color-1);
+}
+.text-color-2 {
+	color: var(--text-color-2);
+}

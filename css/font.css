@@ -1,0 +1,388 @@
+@font-face {
+	font-family: "TomatoGrotesk-Regular";
+	font-display: swap;
+	src: url("../font/tomato/TomatoGrotesk-Regular.otf");
+}
+@font-face {
+	font-family: "TomatoGrotesk-SemiBold";
+	font-display: swap;
+	src: url("../font/tomato/TomatoGrotesk-SemiBold.otf");
+}
+@font-face {
+	font-family: "TomatoGrotesk-Medium";
+	font-display: swap;
+	src: url("../font/tomato/TomatoGrotesk-Medium.otf");
+}
+@font-face {
+	font-family: "TomatoGrotesk-Bold";
+	font-display: swap;
+	src: url("../font/tomato/TomatoGrotesk-Bold.otf");
+}
+@font-face {
+	font-family: "TomatoGrotesk-Light";
+	font-display: swap;
+	src: url("../font/tomato/TomatoGrotesk-Light.otf");
+}
+@font-face {
+	font-family: "TomatoGrotesk-Black";
+	font-display: swap;
+	src: url("../font/tomato/TomatoGrotesk-Black.otf");
+}
+@font-face {
+	font-family: "visbycf-medium";
+	font-display: swap;
+	src: url("../font/visby-cf/visbycf-medium.otf");
+}
+@font-face {
+	font-family: "visbycf-demibold";
+	font-display: swap;
+	src: url("../font/visby-cf/visbycf-demibold.otf");
+}
+@font-face {
+	font-family: "visbycf-bold";
+	font-display: swap;
+	src: url("../font/visby-cf/visbycf-bold.otf");
+}
+@font-face {
+	font-family: "visbycf-regular";
+	font-display: swap;
+	src: url("../font/visby-cf/visbycf-regular.otf");
+}
+@font-face {
+	font-family: "visbycf-heavy";
+	font-display: swap;
+	src: url("../font/visby-cf/visbycf-heavy.woff2");
+}
+@font-face {
+	font-family: "ClashDisplay-Bold";
+	src: url("../font/clashdisplay/ClashDisplay-Bold.otf");
+}
+@font-face {
+	font-family: "clashdisplay-Semibold";
+	src: url("../font/clashdisplay/ClashDisplay-Semibold.otf");
+	font-display: swap;
+}
+@font-face {
+	font-family: "clashdisplay-Medium";
+	src: url("../font/clashdisplay/ClashDisplay-Medium.otf");
+	font-display: swap;
+}
+@font-face {
+	font-family: "ClashDisplay-Regular";
+	src: url("../font/clashdisplay/ClashDisplay-Regular.otf");
+	font-display: swap;
+}
+:root {
+	/* Heading Font Start Here */
+	--secondary-regular-font: "ClashDisplay-Regular";
+	--secondary-semibold-font: "ClashDisplay-Semibold";
+	--secondary-medium-font: "ClashDisplay-Medium";
+	--secondary-bold-font: "ClashDisplay-Bold";
+
+	--primary-regular-font: "TomatoGrotesk-Regular";
+	--primary-semibold-font: "TomatoGrotesk-SemiBold";
+	--primary-medium-font: "TomatoGrotesk-Medium";
+	--primary-bold-font: "TomatoGrotesk-Bold";
+	--primary-black-font: "TomatoGrotesk-Black";
+
+	--primaryvisby-bold-font: "visbycf-bold";
+	--primaryvisby-demibold-font: "visbycf-demibold";
+	--primaryvisby-medium-font: "visbycf-medium";
+	--primaryvisby-regular-font: "visbycf-regular";
+	--primaryvisby-heavy-font: "visbycf-heavy";
+}
+/* Fonts family */
+
+.secondary-regular-font {
+	font-family: var(--secondary-regular-font);
+}
+.secondary-medium-font {
+	font-family: var(--secondary-medium-font);
+}
+
+.secondary-semibold-font {
+	font-family: var(--secondary-semibold-font);
+}
+.secondary-bold-font {
+	font-family: var(--secondary-bold-font);
+}
+
+.primary-regular-font {
+	font-family: var(--primary-regular-font);
+}
+.primary-semibold-font {
+	font-family: var(--primary-semibold-font);
+}
+
+.primary-medium-font {
+	font-family: var(--primary-medium-font);
+}
+
+.primary-bold-font {
+	font-family: var(--primary-bold-font);
+}
+.primary-black-font {
+	font-family: var(--primary-black-font);
+}
+.primaryvisby-regular-font {
+	font-family: var(--primaryvisby-regular-font);
+}
+.primaryvisby-demibold-font {
+	font-family: var(--primaryvisby-demibold-font);
+}
+.primaryvisby-medium-font {
+	font-family: var(--primaryvisby-medium-font);
+}
+.primaryvisby-bold-font {
+	font-family: var(--primaryvisby-bold-font);
+}
+.primaryvisby-havy-font {
+	font-family: var(--primaryvisby-heavy-font);
+}
+/* Fonts family  */
+
+/* Fonts sizes  */
+.xxl-font {
+	font-size: 200px;
+}
+.xl-font {
+	font-size: 70px;
+}
+.level-1 {
+	font-size: 45px;
+}
+
+.level-2 {
+	font-size: 35px;
+}
+
+.level-3 {
+	font-size: 28px;
+}
+
+.level-4 {
+	font-size: 23px;
+}
+.level-5 {
+	font-size: 19px;
+}
+
+.level-6 {
+	font-size: 15px;
+}
+
+.level-7 {
+	font-size: 14px;
+}
+
+.level-8 {
+	font-size: 12px;
+}
+@media (max-width: 1367px) {
+	.xxl-font {
+		font-size: 180px;
+	}
+	.xl-font {
+		font-size: 65px;
+	}
+	.level-1 {
+		font-size: 40px;
+	}
+
+	.level-2 {
+		font-size: 32px;
+	}
+
+	.level-3 {
+		font-size: 23px;
+	}
+
+	.level-4 {
+		font-size: 18px;
+	}
+
+	.level-5-lg {
+		font-size: 17px;
+	}
+	.level-5 {
+		font-size: 15px;
+	}
+
+	.level-6 {
+		font-size: 14px;
+	}
+
+	.level-7 {
+		font-size: 12px;
+	}
+
+	.level-8 {
+		font-size: 11px;
+	}
+	.usd-btn {
+		width: 128px;
+	}
+}
+@media (max-width: 1024px) {
+	.level-1 {
+		font-size: 35px;
+	}
+
+	.level-2 {
+		font-size: 23px;
+	}
+
+	.level-3 {
+		font-size: 21px;
+	}
+
+	.level-4 {
+		font-size: 19px;
+	}
+
+	.level-5-lg {
+		font-size: 17px;
+	}
+	.level-5 {
+		font-size: 16px;
+	}
+
+	.level-6 {
+		font-size: 13px;
+	}
+
+	.level-7 {
+		font-size: 13px;
+	}
+
+	.level-8 {
+		font-size: 12px;
+	}
+	.usd-btn {
+		width: 150px;
+	}
+}
+@media (max-width: 912px) {
+	.level-1 {
+		font-size: 60px;
+	}
+
+	.level-2 {
+		font-size: 35px;
+	}
+
+	.level-3 {
+		font-size: 32px;
+	}
+
+	.level-4 {
+		font-size: 25px;
+	}
+
+	.level-5-lg {
+		font-size: 24px;
+	}
+	.level-5 {
+		font-size: 20px;
+	}
+
+	.level-6 {
+		font-size: 22px;
+	}
+
+	.level-7 {
+		font-size: 21px;
+	}
+
+	.level-8 {
+		font-size: 14px;
+	}
+	.usd-btn {
+		width: 150px;
+	}
+}
+@media (max-width: 576px) {
+	.level-1 {
+		font-size: 32px !important;
+	}
+
+	.level-2 {
+		font-size: 27px !important;
+	}
+
+	.level-3 {
+		font-size: 21px !important;
+	}
+
+	.level-4 {
+		font-size: 19px !important;
+	}
+
+	.level-5-lg {
+		font-size: 18px !important;
+	}
+	.level-5 {
+		font-size: 17px !important;
+	}
+
+	.level-6 {
+		font-size: 18px !important;
+	}
+
+	.level-7 {
+		font-size: 14px !important;
+	}
+
+	.level-8 {
+		font-size: 15px !important;
+	}
+}
+@media (max-width: 281px) {
+	.level-1 {
+		font-size: 25px !important;
+	}
+
+	.level-2 {
+		font-size: 22px !important;
+	}
+
+	.level-3 {
+		font-size: 17px !important;
+	}
+
+	.level-4 {
+		font-size: 15px !important;
+	}
+
+	.level-5-lg {
+		font-size: 14px !important;
+	}
+	.level-5 {
+		font-size: 13px !important;
+	}
+
+	.level-6 {
+		font-size: 14px !important;
+	}
+
+	.level-7 {
+		font-size: 11px !important;
+	}
+
+	.level-8 {
+		font-size: 11px !important;
+	}
+}
+
+/* Fonts sizes  */
+
+/* border-radius */
+.rounded-wrapper {
+	border-radius: 30px;
+}
+.border-danger1 {
+	border: 1px solid #f26722 !important;
+}
+.border-danger1:hover {
+	color: #f26722;
+}

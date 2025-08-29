@@ -1,0 +1,43 @@
+/* header start here */
+.web_header .web_logo img {
+	width: 235px;
+	height: 57px;
+}
+.header_icon_wrapper::before {
+	content: "";
+	position: absolute;
+	width: 1px;
+	height: 73px;
+	background: #b8bfc5;
+	left: -22px;
+}
+.header_icon_box img {
+	width: 20px;
+	height: 20px;
+}
+.nav-link {
+	color: #a9a9a9;
+}
+li.nav-item {
+	padding: 5px;
+}
+.nav-link:focus,
+.nav-link:hover {
+	color: #fff;
+}
+.wrapper-letter {
+	letter-spacing: 4px;
+}
+.wrapper-position {
+	right: -5px;
+	top: 0px;
+	width: 14px;
+	height: 14px;
+}
+.wrapper-position h6 {
+	font-size: 11px;
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	color: #fff;
+}
